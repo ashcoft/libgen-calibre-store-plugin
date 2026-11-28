@@ -25,21 +25,6 @@
       "viewerDidAuthor": false
     },
     {
-      "id": "IC_kwDOOsV3ms8AAAABmjDE2w",
-      "author": {
-        "login": "sourcery-ai"
-      },
-      "authorAssociation": "NONE",
-      "body": "Sorry @ashcoft, you've used your own review budget of 250,000 diff characters for the last 7 days.\n\nYou can request another review in 21 hours by commenting `@sourcery-ai review`. [Upgrade](https://app.sourcery.ai/dashboard/billing?connection=github&owner=ashcoft&from_surface=github_bot&intent=rate_limit_hit) to get a review now.",
-      "createdAt": "2026-11-14T18:00:13Z",
-      "includesCreatedEdit": false,
-      "isMinimized": false,
-      "minimizedReason": "",
-      "reactionGroups": [],
-      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/3#issuecomment-6881854683",
-      "viewerDidAuthor": false
-    },
-    {
       "id": "IC_kwDOOsV3ms8AAAABmjDJ4w",
       "author": {
         "login": "coderabbitai"
@@ -196,6 +181,6 @@
   ],
   "state": "MERGED",
   "title": "Support alternate LibGen mirrors and tagged releases",
-  "updatedAt": "2026-11-15T03:13:19Z",
+  "updatedAt": "2026-11-28T02:33:06Z",
   "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/3"
 }

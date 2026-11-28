@@ -25,21 +25,6 @@
       "viewerDidAuthor": false
     },
     {
-      "id": "IC_kwDOOsV3ms8AAAABmiJXkg",
-      "author": {
-        "login": "pullfrog"
-      },
-      "authorAssociation": "NONE",
-      "body": "**Your Pullfrog Router balance is empty, and this repo has no API key to fall back on.** Add Router credit, or connect your own provider key or subscription.\n\n[Billing and providers →](https://pullfrog.com/console/ashcoft#billing)\n\n<!-- PULLFROG_DIVIDER_DO_NOT_REMOVE_PLZ -->\n<sup><a href=\"https://pullfrog.com\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pullfrog.com/logos/frog-white-full-18px.png\"><img src=\"https://pullfrog.com/logos/frog-green-full-18px.png\" width=\"9px\" height=\"9px\" style=\"vertical-align: middle; \" alt=\"Pullfrog\"></picture></a>&nbsp;&nbsp;｜ [Rerun failed job ➔](https://pullfrog.com/trigger/ashcoft/libgen-calibre-store-plugin/43617351806?action=rerun) ｜ [View workflow run](https://github.com/ashcoft/libgen-calibre-store-plugin/actions/runs/43617351806) ｜ via [Pullfrog](https://pullfrog.com)</sup>",
-      "createdAt": "2026-11-14T16:45:35Z",
-      "includesCreatedEdit": true,
-      "isMinimized": false,
-      "minimizedReason": "",
-      "reactionGroups": [],
-      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/2#issuecomment-6880909202",
-      "viewerDidAuthor": false
-    },
-    {
       "id": "IC_kwDOOsV3ms8AAAABmiJarg",
       "author": {
         "login": "sourcery-ai"
@@ -97,21 +82,6 @@
       "minimizedReason": "",
       "reactionGroups": [],
       "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/2#issuecomment-6880919599",
-      "viewerDidAuthor": false
-    },
-    {
-      "id": "IC_kwDOOsV3ms8AAAABmihuQg",
-      "author": {
-        "login": "pullfrog"
-      },
-      "authorAssociation": "NONE",
-      "body": "**Your Pullfrog Router balance is empty, and this repo has no API key to fall back on.** Add Router credit, or connect your own provider key or subscription.\n\n[Billing and providers →](https://pullfrog.com/console/ashcoft#billing)\n\n<!-- PULLFROG_DIVIDER_DO_NOT_REMOVE_PLZ -->\n<sup><a href=\"https://pullfrog.com\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pullfrog.com/logos/frog-white-full-18px.png\"><img src=\"https://pullfrog.com/logos/frog-green-full-18px.png\" width=\"9px\" height=\"9px\" style=\"vertical-align: middle; \" alt=\"Pullfrog\"></picture></a>&nbsp;&nbsp;｜ [Rerun failed job ➔](https://pullfrog.com/trigger/ashcoft/libgen-calibre-store-plugin/43620193726?action=rerun) ｜ [View workflow run](https://github.com/ashcoft/libgen-calibre-store-plugin/actions/runs/43620193726) ｜ via [Pullfrog](https://pullfrog.com)</sup>",
-      "createdAt": "2026-11-14T17:16:55Z",
-      "includesCreatedEdit": false,
-      "isMinimized": false,
-      "minimizedReason": "",
-      "reactionGroups": [],
-      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/2#issuecomment-6881308226",
       "viewerDidAuthor": false
     },
     {
@@ -505,6 +475,6 @@
   ],
   "state": "MERGED",
   "title": "Add Nx",
-  "updatedAt": "2026-11-14T19:49:14Z",
+  "updatedAt": "2026-11-28T02:33:06Z",
   "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/2"
 }
