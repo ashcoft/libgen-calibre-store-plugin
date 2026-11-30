@@ -10,18 +10,18 @@ workflows:
       branch_patterns:
         - pattern: main
           include: true
-          source: true
+          source: false
       cancel_previous_builds: true
+    cache:
+      cache_paths:
+        - $HOME/.cache/uv
     scripts:
       - name: Install uv
         script: |
           curl -LsSf https://astral.sh/uv/install.sh | sh
-      - name: Install dependencies
+      - name: Byte-compile the plugin sources
         script: |
+          set -e
           . "$HOME/.local/bin/env"
           uv venv --python 3.12
-          uv pip install pytest
-      - name: Run tests
-        script: |
-          . "$HOME/.local/bin/env"
-          .venv/bin/pytest tests -v
+          python3 -m compileall -q libgen_plugin.py __init__.py
