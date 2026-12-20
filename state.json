@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repo_slug": "ashcoft/libgen-calibre-store-plugin",
-  "last_sync_at": "2026-12-20T12:25:27Z",
+  "last_sync_at": "2026-12-20T21:39:48Z",
   "last_activity_at": "2026-12-09T02:20:50Z",
   "cursors": {
-    "issues": "2026-12-20T12:25:27Z",
-    "pulls": "2026-12-20T12:25:27Z",
-    "discussions": "2026-12-20T12:25:27Z",
-    "commits": "2026-12-20T12:25:27Z"
+    "issues": "2026-12-20T21:39:48Z",
+    "pulls": "2026-12-20T21:39:48Z",
+    "discussions": "2026-12-20T21:39:48Z",
+    "commits": "2026-12-20T21:39:48Z"
   },
-  "last_run_url": "https://github.com/ashcoft/libgen-calibre-store-plugin/actions/runs/50624805762",
+  "last_run_url": "https://github.com/ashcoft/libgen-calibre-store-plugin/actions/runs/50683471522",
   "created_at": "2026-11-14T22:28:50.660Z",
-  "updated_at": "2026-12-20T12:25:29.464Z"
+  "updated_at": "2026-12-20T21:39:49.322Z"
 }
