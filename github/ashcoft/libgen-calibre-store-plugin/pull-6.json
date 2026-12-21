@@ -1,0 +1,210 @@
+{
+  "author": {
+    "id": "MDQ6VXNlcjExMTU4NTQ=",
+    "is_bot": false,
+    "login": "ashcoft",
+    "name": "Dony Wibowo"
+  },
+  "baseRefName": "main",
+  "body": "## **User description**\n> This pull request was created by an AI agent (OpenHands) on behalf of @ashcoft.\n\n## Description\n\nClears the high-severity Dependabot alert against `zod` 4.4.3 in `.agent/package-lock.json`.\n\n```diff\n--- a/.agent/package.json\n+++ b/.agent/package.json\n@@\n   \"devDependencies\": {\n     \"@types/node\": \"^20.0.0\",\n     \"typescript\": \"^5.7.0\"\n+  },\n+  \"overrides\": {\n+    \"zod\": \"^4.6.6\"\n   }\n }\n```\n\n```diff\n--- a/.agent/package-lock.json\n+++ b/.agent/package-lock.json\n@@\n-      \"version\": \"4.4.3\",\n+      \"version\": \"4.6.7\",\n```\n\n## Motivation and Context\n\n`zod` is not a direct dependency — it arrives transitively through `acpx` under `.agent/`. 4.6.6 is the first patched release on the same major, so an override fixes it without any API change for the consumer.\n\nAn override is the right tool here specifically because nothing in this manifest declares `zod` itself; bumping a direct dependency would have changed the declared dependency set of the tool package.\n\n## How Has This Been Tested?\n\n- `npm install --package-lock-only --ignore-scripts` in `.agent/` resolves `zod` 4.6.7 and reports `found 0 vulnerabilities`.\n- The lockfile diff is the single package (`4.4.3` → `4.6.7`, new `resolved` and `integrity`); nothing else moved.\n- No source file, script or declared dependency changed.\n\n- [ ] Unit tests pass\n- [ ] Integration tests pass\n- [ ] Manual testing performed\n\n## Types of changes\n\n- [x] Bug fix (non-breaking change which fixes an issue)\n\n## AI Assistance\n\nChange, commit message and this description were produced with OpenHands running `deepseek-v4.1-flash`. The commit carries an `Assisted-by: OpenHands:deepseek-v4.1-flash` trailer.\n\n\n@ashcoft can click here to [continue refining the PR](https://app.all-hands.dev/canvas/conversations/7e846276-6899-4b1b-a407-539cf8406006)\n\n<!-- This is an auto-generated description by cubic. -->\n---\n## Summary by cubic\nFixes the high-severity Dependabot alert against `zod` 4.4.3 in `.agent/`, which is pulled in transitively through `acpx`.\n\n- Adds an `overrides` entry in `.agent/package.json` pinning `zod` to a patched release (`^4.6.6`).\n- Updates `.agent/package-lock.json` to resolve `zod` 4.6.7; `npm install --package-lock-only` reports 0 vulnerabilities.\n- No source files, scripts, or declared dependencies changed.\n\n<sup>Written for commit 42007d6c490f25680f0221c0b69d620df168950d. Summary will update on new commits.</sup>\n\n<a href=\"https://cubic.dev/pr/ashcoft/libgen-calibre-store-plugin/pull/6?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/ashcoft/libgen-calibre-store-plugin/6?returnTo=https%3A%2F%2Fgithub.com%2Fashcoft%2Flibgen-calibre-store-plugin%2Fpull%2F6&source=description\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"><img alt=\"Turn on auto-fix\" src=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"></picture></a>\n\n<!-- End of auto-generated description by cubic. -->\n\n<!-- Reviewable:start -->\n- - -\nThis change is [<img src=\"https://reviewable.io/review_button.svg\" height=\"34\" align=\"absmiddle\" alt=\"Reviewable\"/>](https://reviewable.io/reviews/ashcoft/libgen-calibre-store-plugin/6)\n<!-- Reviewable:end -->\n\n\n___\n\n## **CodeAnt-AI Description**\n**Patch high-severity zod vulnerability in agent dependencies**\n\n### What Changed\n- Agent tooling now resolves zod 4.6.7 instead of vulnerable 4.4.3 through an override to 4.6.6 or newer\n- Only the zod entry in the lockfile changed; no source files or declared dependencies were modified\n\n### Impact\n`✅ High-severity zod alert cleared for .agent`\n`✅ Zero vulnerabilities reported for agent dependencies`\n<details><summary><strong>💡 Usage Guide</strong></summary>\n\n### Checking Your Pull Request\nEvery time you make a pull request, our system automatically looks through it. We check for security issues, mistakes in how you're setting up your infrastructure, and common code problems. We do this to make sure your changes are solid and won't cause any trouble later.\n\n### Talking to CodeAnt AI\nGot a question or need a hand with something in your pull request? You can easily get in touch with CodeAnt AI right here. Just type the following in a comment on your pull request, and replace \"Your question here\" with whatever you want to ask:\n<pre>\n<code>@codeant-ai ask: Your question here</code>\n</pre>\nThis lets you have a chat with CodeAnt AI about your pull request, making it easier to understand and improve your code.\n\n#### Example\n<pre>\n<code>@codeant-ai ask: Can you suggest a safer alternative to storing this secret?</code>\n</pre>\n\n### Preserve Org Learnings with CodeAnt\nYou can record team preferences so CodeAnt AI applies them in future reviews. Reply directly to the specific CodeAnt AI suggestion (in the same thread) and replace \"Your feedback here\" with your input:\n<pre>\n<code>@codeant-ai: Your feedback here</code>\n</pre>\nThis helps CodeAnt AI learn and adapt to your team's coding style and standards.\n\n#### Example\n<pre>\n<code>@codeant-ai: Do not flag unused imports.</code>\n</pre>\n\n### Retrigger review\nAsk CodeAnt AI to review the PR again, by typing:\n<pre>\n<code>@codeant-ai: review</code>\n</pre>\n\n### Check Your Repository Health\nTo analyze the health of your code repository, visit our dashboard at [https://app.codeant.ai](https://app.codeant.ai). This tool helps you identify potential issues and areas for improvement in your codebase, ensuring your repository maintains high standards of code health.\n\n</details>\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **Chores**\n  * This update contains internal maintenance only. There are no changes to the app’s features, interface, or behavior, and no changes are required from you. Existing functionality remains available as before.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- greptile_comment -->\n\n<!-- greptile_summary -->\n\n<h2>Confidence Score: 5/5<a href=\"https://app.greptile.com/api/retrigger?id=150530281&amp;sig=29631b438bccb0bf6fad41e382fd462691897956c3bbd39a74c49c408f2284f3\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://greptile-static-assets.s3.amazonaws.com/badges/RetriggerDark.svg?v=2\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://greptile-static-assets.s3.amazonaws.com/badges/Retrigger.svg?v=2\"><img alt=\"Retrigger\" src=\"https://greptile-static-assets.s3.amazonaws.com/badges/Retrigger.svg?v=2\" align=\"right\"></picture></a><a href=\"https://app.greptile.com/-/switch-tenant?tenant=havo&amp;next=%2Fashcoft%2Flibgen-calibre-store-plugin%2Fpull%2F6&amp;utm_source=greptile_review&amp;utm_medium=github&amp;utm_campaign=view_in_greptile\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://greptile-static-assets.s3.amazonaws.com/badges/ViewInGreptileDark.svg?v=2\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://greptile-static-assets.s3.amazonaws.com/badges/ViewInGreptile.svg?v=2\"><img alt=\"View in Greptile\" src=\"https://greptile-static-assets.s3.amazonaws.com/badges/ViewInGreptile.svg?v=2\" align=\"right\"></picture></a></h2>\n\n<!-- greptile-impact-verdict --> This PR is safe to merge.\n\n<h3>Summary</h3>\n\nThe agent tooling now resolves Zod to a patched release without adding a direct dependency.\n\n- The .agent runtime now installs zod 4.6.7.\n\n<!-- greptile_confidence_score:5 -->\n\n<sub>Reviews (1) · Last reviewed commit: [\"fix(deps): override zod to a patched rel...\"](https://github.com/ashcoft/libgen-calibre-store-plugin/commit/42007d6c490f25680f0221c0b69d620df168950d) · [Reviewed by Greptile v6](https://www.greptile.com/?utm_source=greptile_review&utm_medium=github&utm_campaign=review_public&utm_content=ashcoft/libgen-calibre-store-plugin)</sub>\n\n<!-- /greptile_comment -->",
+  "closedAt": null,
+  "comments": [
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1r-K-Q",
+      "author": {
+        "login": "bolt-new-by-stackblitz"
+      },
+      "authorAssociation": "NONE",
+      "body": "<a href=\"https://stackblitz.com/~/github.com/ashcoft/libgen-calibre-store-plugin/pull/6\"><img src=\"https://developer.stackblitz.com/img/review_pr_small.svg\" alt=\"Review PR in StackBlitz Codeflow\" align=\"left\" width=\"103\" height=\"20\" target=\"_blank\"></a> _Run & review this pull request in [StackBlitz Codeflow](https://stackblitz.com/~/github.com/ashcoft/libgen-calibre-store-plugin/pull/6)._\n",
+      "createdAt": "2026-12-21T00:40:50Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897844473",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1r-MJQ",
+      "author": {
+        "login": "sourcery-ai"
+      },
+      "authorAssociation": "NONE",
+      "body": "Sorry @ashcoft, Sourcery didn't review this pull request. You've used all 10,000 of your free open source reviewed lines for this month.\n\nIf you need more lines, [choose a plan](https://app.sourcery.ai/dashboard/billing?connection=github&owner=ashcoft&from_surface=github_bot&intent=open_source_allowance_used&placement=comment&choose_plan=1), or wait until 1 January 2027.",
+      "createdAt": "2026-12-21T00:40:51Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897844773",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1r-QZQ",
+      "author": {
+        "login": "codeant-ai"
+      },
+      "authorAssociation": "NONE",
+      "body": "## <a href=\"https://codeant.ai/\" title=\"CodeAnt AI\"><img src=\"https://new-codeant-butcket.s3.us-west-1.amazonaws.com/badges/codeant-block-purple-v2.svg\" width=\"28\" height=\"28\" align=\"absmiddle\" style=\"vertical-align:middle\" alt=\"CodeAnt\" /></a>&nbsp; CodeAnt Review Status\n\n**✅&nbsp; Review completed**\n\n| Status | Commit | Started (UTC) | Finished (UTC) |\n| --- | --- | --- | --- |\n| ✅&nbsp; `#910f9` Reviewed your PR | `42007d6` | Dec 21, 2026 · 00:40 | 00:41 |\n\n<!-- codeant-review-status:[{\"run_id\":\"910f90b792a5\",\"label\":\"Reviewed your PR\",\"commit\":\"42007d6c490f25680f0221c0b69d620df168950d\",\"started\":\"2026-12-21T00:40:54.753050\",\"finished\":\"2026-12-21T00:41:48.304630\",\"done\":true}] -->",
+      "createdAt": "2026-12-21T00:40:55Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897845861",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1r-SLA",
+      "author": {
+        "login": "coderabbitai"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- coderabbit-ai-generated:v1 -->\n\n<!-- This is an auto-generated comment: summarize by coderabbit.ai -->\n<!-- review_stack_entry_start -->\n\n<a href=\"https://app.coderabbit.ai/change-stack/ashcoft/libgen-calibre-store-plugin/pull/6?scope=ghh_OusAJGA4HG8ljoOV0wJvVx8NmnZIjc2DdjmxOu0xZWA&amp;cs_source=review_comment\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-stack-buttons-v1/explain-change-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-stack-buttons-v1/explain-change.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-stack-buttons-v1/explain-change.svg\" alt=\"Explain Change →\" height=\"32\"></picture></a>\n\n<!-- review_stack_entry_end -->\n<!-- recent_review_status_start -->\n\nNo actionable comments were generated in the recent review.\n\n<!-- recent_review_status_end -->\n<strong>Merge Risk:</strong> <strong><picture><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/risk-unassessed-16.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Minimal</strong> · up to <code>42007</code> · assessed changes only\n\n<!-- final_review_risk_start -->\n<!-- final_review_risk_label\n**Merge Risk:** **⚪ Minimal** · up to `42007`\n-->\n<!-- final_review_risk_coverage:{\"sourceCommitId\":\"42007d6c490f25680f0221c0b69d620df168950d\",\"coveredCommitId\":\"42007d6c490f25680f0221c0b69d620df168950d\",\"kind\":\"reviewed\",\"pathFiltersExcludedFiles\":true} -->\n\nPath filters excluded changed files. This rating applies only to the assessed changes.\n\n[View Merge Risk details in Change Stack](https://app.coderabbit.ai/change-stack/ashcoft/libgen-calibre-store-plugin/pull/6/overview?scope=ghh_OusAJGA4HG8ljoOV0wJvVx8NmnZIjc2DdjmxOu0xZWA)\n<!-- final_review_risk_end -->\n<details>\n<summary><strong>Architecture risk:</strong> <strong><picture><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/risk-low-16.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Low</strong> · up to <code>42007</code></summary>\n<dl>\n<dd>\n<br>\n\n<!-- architecture_review_start -->\n<!-- architecture_review_label\n### Architecture Summary\n\n**Architecture risk:** **🔵 Low** · up to `42007`\n-->\n\nThe changed surface does not map to a changed system, dependency edge, entrypoint, or external dependency.\n\n**Changed areas:** None identified.\n<!-- architecture_review_end -->\n\n</dd>\n</dl>\n</details>\n<!-- walkthrough_start -->\n\n<details>\n<summary><strong>Walkthrough</strong></summary>\n<dl>\n<dd>\n<br>\n\nThe `.agent` package manifest adds an npm override that selects `zod` version `^4.6.6`.\n\n**Changes: Agent dependency update**\n\n|Layer / File(s)|Summary|\n|:---|:---|\n|**Set the zod override** <br> `.agent/package.json`|The manifest adds an override for `zod` at `^4.6.6`.|\n\n<!-- change_assessment_start -->\n\n\n**Estimated code review effort:** 1 (Trivial) | ~3 minutes\n\n<!-- change_assessment_commit:\"42007d6c490f25680f0221c0b69d620df168950d\" -->\n<!-- change_assessment_priority:{\"version\":1,\"urgency\":\"p2\",\"manual\":false} -->\n**Change:** Other · **Severity of issue fixed:** High\n<!-- change_assessment_end -->\n\n</dd>\n</dl>\n</details>\n\n<!-- walkthrough_end -->\n<!-- pre_merge_checks_walkthrough_start -->\n\n<details>\n<summary><strong>Pre-merge checks: <sup><picture><img src=\"https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-counter-passed-14-v2.svg\" width=\"14\" height=\"14\" align=\"middle\" alt=\"Passed\" title=\"Passed\"></picture></sup> 4</strong></summary>\n<dl>\n<dd>\n<br>\n\n| Check | Explanation |\n| :- | :- |\n| ![Passed](https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-passed.svg)&nbsp;Title check | The title \"fix(deps): override zod to a patched release\" matches the only functional change in the PR. The PR adds an npm overrides entry in .agent/package.json that pins zod to ^4.6.6, and the lockfi… |\n| ![Passed](https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-passed.svg)&nbsp;Linked Issues check | Check skipped because no linked issues were found for this pull request. |\n| ![Passed](https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-passed.svg)&nbsp;Out of Scope Changes check | Check skipped because no linked issues were found for this pull request. |\n| ![Passed](https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-passed.svg)&nbsp;Description Check | Check skipped - CodeRabbit’s high-level summary is enabled. |\n\n<details>\n<summary><strong>Full details: Title check</strong></summary>\n<dl>\n<dd>\n<br>\n\n**Explanation**\n\nThe title \"fix(deps): override zod to a patched release\" matches the only functional change in the PR. The PR adds an npm overrides entry in .agent/package.json that pins zod to ^4.6.6, and the lockfile moves zod from 4.4.3 to 4.6.7 to address a Dependabot alert. The title names the package, the action, and the reason, so a reviewer scanning history can identify the change.\n\n</dd>\n</dl>\n</details>\n\n</dd>\n</dl>\n</details>\n\n<!-- pre_merge_checks_walkthrough_end -->\n\n<!-- autopilot:start -->\n- [ ] <!-- {\"checkboxId\":\"2708ad07-9f24-4260-9c11-7dc76a49f2e3\"} --> <strong title=\"Keep fixing CodeRabbit findings and required CI, and resolving merge conflicts\">Autofix</strong> · Keep fixing CodeRabbit findings and required CI, and resolving merge conflicts\n<!-- autopilot:end -->\n<!-- tips_start -->\n\n\n\nThanks for using [CodeRabbit](https://coderabbit.ai?utm_source=oss&utm_medium=github&utm_campaign=ashcoft/libgen-calibre-store-plugin&utm_content=6)! It's free for OSS, and your support helps us grow. If you like it, consider giving us a shout-out.\n\n<details>\n<summary><strong>Share</strong></summary>\n<dl>\n<dd>\n<br>\n\n- [X](https://twitter.com/intent/tweet?text=I%20just%20used%20%40coderabbitai%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20the%20proprietary%20code.%20Check%20it%20out%3A&url=https%3A//coderabbit.ai)\n- [Mastodon](https://mastodon.social/share?text=I%20just%20used%20%40coderabbitai%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20the%20proprietary%20code.%20Check%20it%20out%3A%20https%3A%2F%2Fcoderabbit.ai)\n- [Reddit](https://www.reddit.com/submit?title=Great%20tool%20for%20code%20review%20-%20CodeRabbit&text=I%20just%20used%20CodeRabbit%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20proprietary%20code.%20Check%20it%20out%3A%20https%3A//coderabbit.ai)\n- [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcoderabbit.ai&mini=true&title=Great%20tool%20for%20code%20review%20-%20CodeRabbit&summary=I%20just%20used%20CodeRabbit%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20proprietary%20code)\n\n</dd>\n</dl>\n</details>\n\n<!-- tips_end -->\n\n<!-- verify_invitation_start -->\n### CodeRabbit Verify\n\n<!-- verify-organization-approval -->\n<!-- verify-funding-notice:start -->\nVerify needs a billing update. Ask a billing admin to review Agent access. [Open billing](<https://app.coderabbit.ai/settings/billing?orgId=c49ea723-1407-447a-981c-90d293e9bbb8&orgProvider=github>)\n<!-- verify-funding-notice:end -->\n<!-- verify_invitation_end -->\n<!-- recent_review_start -->\n\n<h6>\n<details>\n<summary><strong><picture><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/info.svg\" width=\"12\" height=\"12\" align=\"absmiddle\" alt=\"\"></picture> Recent review info</strong></summary>\n<dl>\n<dd>\n<br>\n\n<!-- review_info_content -->\n<details>\n<summary><strong><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/cog-dark.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/cog.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Run configuration</strong></summary>\n<dl>\n<dd>\n<br>\n\n- **Source mode**: Auto\n- **Repository**: Unavailable\n- **Branch**: Unavailable\n- **File**: No configuration file from this repository applied\n- **Commit**: Unavailable\n- **Layers**: Repository UI\n- **Review profile**: CHILL\n- **Plan**: Advanced\n- **Run ID**: `8bb02194-e866-4071-9191-14cd257f53db`\n\n</dd>\n</dl>\n</details>\n\n<details>\n<summary><strong><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/git-commit-horizontal-dark.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/git-commit-horizontal.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Commits</strong></summary>\n<dl>\n<dd>\n<br>\n\nReviewing files that changed from the base of the PR and between 6eff18eebf342c1cf9fe8ac6e22fa9e0e12272d2 and 42007d6c490f25680f0221c0b69d620df168950d.\n\n</dd>\n</dl>\n</details>\n\n<details>\n<summary><strong><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/file-minus-corner-dark.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/file-minus-corner.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Files ignored due to path filters: 1</strong></summary>\n<dl>\n<dd>\n<br>\n\n* `.agent/package-lock.json` is excluded by `!**/package-lock.json`\n\n</dd>\n</dl>\n</details>\n\n<details>\n<summary><strong><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/file-plus-corner-dark.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/file-plus-corner.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Files selected for processing: 1</strong></summary>\n<dl>\n<dd>\n<br>\n\n* `.agent/package.json`\n\n</dd>\n</dl>\n</details>\n\n**Included review availability:** This review used your included allowance. Your plan provides up to 1 included review per hour; 0 remain after this review.\n\n</dd>\n</dl>\n</details>\n</h6>\n\n<!-- recent_review_end -->",
+      "createdAt": "2026-12-21T00:40:57Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897846316",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1r-d9Q",
+      "author": {
+        "login": "mergestorm-vortex"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- code-review-agent:overview -->\n### Repository overview\n\n<details>\n<summary>Architecture and data flow</summary>\n\n### Architecture\n- This is a single Python Calibre Store plugin, rather than a multi-package application. Calibre discovers the metadata shim in `__init__.py`; its `LibgenStore` declaration points to `calibre_plugins.store_libgen.libgen_plugin:LibgenStorePlugin` as the implementation and advertises EPUB/PDF formats.\n- `libgen_plugin.py` integrates with Calibre's store, result, browser, and web-store dialog APIs, plus PyQt5 and BeautifulSoup. It communicates with Library Genesis mirrors over HTTP; there is no separate service or database in this snapshot.\n- The plugin supports two mirror frontends: legacy HTML-table pages and a JSON API. The configured or automatically selected mirror determines which search and detail-resolution path is used.\n\n### Key modules and data flow\n- `LibgenStorePlugin` owns store configuration and the selected `libgen_url`. Its mirror configuration widget offers automatic detection and each listed mirror; saving settings stores the selection. Auto detection checks JSON/API mirrors first and then probes legacy homepages.\n- The Calibre `search()` entry point delegates to `search_libgen()`. Legacy searches construct a Libgen homepage query, parse the HTML table with BeautifulSoup, and map rows into Calibre `SearchResult` values. The JSON path calls `/api/search/by-params`, paginates using offsets, deduplicates book IDs, and creates corresponding results with title, authors, format, year/language, and a book-page detail URL.\n- Each result retains a detail URL on its originating mirror. When Calibre requests details, legacy results load the detail page and extract a `get.php` link; JSON results request download-link data, follow a landing-page token through the decrypt API, then record an explicit file endpoint. The JSON detail URL remains usable for browser opening when endpoint resolution does not succeed.\n- `open()` presents the mirror or selected detail page in Calibre's `WebStoreDialog`, or opens it externally according to settings. Results and downloads are passed through Calibre's plugin interfaces rather than a repository-owned persistence layer.\n\n### Conventions and tooling\n- The README documents installation as a release ZIP loaded through Calibre's plugin preferences, version/tag alignment with `__init__.py`, mirror choices, and legacy-only advanced search operators. It describes JSON pagination and its metadata behavior.\n- The project has an Nx `project.json` target named `build`; it runs `python -m compileall -q -f __init__.py libgen_plugin.py`. Nx configuration sets version 24.0.6. No root `package.json` or Python workspace manifest was found in the inspected repository listing.\n- `tests/test_libgen_plugin.py` uses `unittest`, fake browser responses, and mocks to exercise mirror settings, HTML and JSON result construction, JSON pagination and download resolution, and legacy download extraction. Its script entry point creates a Qt application before running the suite.\n\n### Reviewer orientation\n- The principal path to follow is Calibre discovery → store configuration/mirror selection → frontend-specific search → `SearchResult` objects → frontend-specific detail/download resolution. The legacy and JSON branches converge at the Calibre result interface, while retaining mirror-specific detail URLs.\n- `README.md` is the user-facing reference for mirror/frontend behavior; `__init__.py` defines plugin metadata; `libgen_plugin.py` contains runtime behavior; `project.json` and `tests/test_libgen_plugin.py` describe the available build and test entry points.\n\n### Data flow\n\n```mermaid\nflowchart TD\n    A[\"Calibre plugin discovery\"] --> B[\"LibgenStore metadata shim\"]\n    B --> C[\"LibgenStorePlugin configuration\"]\n    C --> D[\"Select configured or auto-detected mirror\"]\n    D --> E[\"search_libgen query dispatch\"]\n    E --> F[\"Legacy HTML search and parsing\"]\n    E --> G[\"JSON API search and pagination\"]\n    F --> H[\"Calibre SearchResult values\"]\n    G --> H\n    H --> I[\"get_details by result mirror\"]\n    I --> J[\"Legacy detail-page link extraction\"]\n    I --> K[\"JSON link, decrypt, and file endpoint resolution\"]\n    J --> L[\"Calibre receives download URL or opens result page\"]\n    K --> L\n```\n\n</details>\n\n<!-- code-review-agent:review-status -->\n<p>1 review · last at <a href=\"https://github.com/ashcoft/libgen-calibre-store-plugin/commit/42007d6c490f25680f0221c0b69d620df168950d\"><code>42007d6</code></a> fix(deps): override zod to a patched release · Generated from <code>main</code></p>",
+      "createdAt": "2026-12-21T00:41:08Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897849333",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1r-yGQ",
+      "author": {
+        "login": "mergify"
+      },
+      "authorAssociation": "NONE",
+      "body": "Tick the box to add this pull request to the merge queue (same as `@mergifyio queue`). If it does not match the queue conditions yet, it enters the queue once it does.\n\n- [ ] Queue this pull request once it meets the queue conditions <!-- mergify:queue-control:queue -->",
+      "createdAt": "2026-12-21T00:41:27Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897854489",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1r_VFQ",
+      "author": {
+        "login": "codeant-ai"
+      },
+      "authorAssociation": "NONE",
+      "body": "## <a href=\"https://codeant.ai/\" title=\"CodeAnt AI\"><img src=\"https://new-codeant-butcket.s3.us-west-1.amazonaws.com/badges/codeant-block-purple-v2.svg\" width=\"28\" height=\"28\" align=\"absmiddle\" style=\"vertical-align:middle\" alt=\"CodeAnt\" /></a>&nbsp; CodeAnt PR Risk\n\n**🟢&nbsp; Low Risk**\n\n- The PR appears safe to merge; no actionable issues were identified in the review.\n\n**Assessed commit:** `42007d6c490f`",
+      "createdAt": "2026-12-21T00:41:59Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897863445",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1r_a3Q",
+      "author": {
+        "login": "codacy-production"
+      },
+      "authorAssociation": "NONE",
+      "body": "## Up to standards :white_check_mark:\n<details><summary><strong>🟢 Issues</strong>  <code>0 issues</code></summary>\n\n> <br/>\n>\n> \n>\n> **Results:**\n> `0` new issues\n>\n>\n>\n> [View in Codacy](https://app.codacy.com/gh/ashcoft/libgen-calibre-store-plugin/pull-requests/6/issues)\n> <br/>\n</details>\n\n\n\n\n\n\n\n<sub>`NEW` Get contextual insights on your PRs based on Codacy's metrics, along with PR and Jira context, without leaving GitHub. [Enable AI reviewer](https://app.codacy.com/organizations/gh/ashcoft/integrations/provider)</sub>\n<sub>`TIP` This summary will be updated as you push new changes.</sub>\n\n<!-- a1b2c3d4-e5f6-7890-abcd-ef1234567890 -->",
+      "createdAt": "2026-12-21T00:42:05Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897864925",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1sACqA",
+      "author": {
+        "login": "greptile-apps"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- greptile_security_summary:0 -->\n\n<!-- greptile_security_run:666980 -->\n\n# <a href=\"\"><img alt=\"security\" src=\"https://greptile-static-assets.s3.amazonaws.com/badges/Security.svg?v=2\" height=\"16\"></a> Security Review\n\nThis PR appears safe to merge from a security standpoint.\n\n<details><summary><strong>What was checked</strong></summary>\n\n* Only the CI agent tooling manifest and lockfile changed; no source, script, workflow, or shipped plugin code was touched.\n* The zod override to 4.6.7 satisfies every declared range in the tree (acpx ^4.4.3, codex-acp ^4.0.0, sdk peer ^3.25.0 || ^4.0.0), so no consumer is forced onto an unexpected version.\n* npm ci in CI stays in sync: the lockfile's zod 4.6.7 satisfies the new override, and npm does not record overrides in the lockfile root, so the file shape matches a real regeneration.\n* The lockfile entry points at registry.npmjs.org with an integrity hash, which npm verifies against the tarball, so a wrong hash fails closed instead of installing different code.\n* No secrets, tokens, or agent authorization paths were affected by this change.\n</details>\n\n<sub>Reviews (1) · Last reviewed commit: [\"fix(deps): override zod to a patched rel...\"](https://github.com/ashcoft/libgen-calibre-store-plugin/commit/42007d6c490f25680f0221c0b69d620df168950d) · [Reviewed by Greptile](https://www.greptile.com/?utm_source=greptile_review&utm_medium=github&utm_campaign=review_public&utm_content=ashcoft/libgen-calibre-store-plugin)</sub>\n\n<!-- greptile-security:666980:summary:0 -->",
+      "createdAt": "2026-12-21T00:42:41Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897875112",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1sAULQ",
+      "author": {
+        "login": "ashcoft"
+      },
+      "authorAssociation": "OWNER",
+      "body": "<!-- havo-code-review -->\n## 🔍 Automated PR Review\n\nBumps the zod dependency from 4.4.3 to 4.6.7 in .agent/package-lock.json (version, resolved URL, and integrity hash updated) and adds an overrides entry in .agent/package.json forcing zod to ^4.6.6. The change is a minimal, consistent dependency version pin with no behaviour change, no new API surface, and no security-relevant code paths. Risk is low; the approach is sound.\n\n`origin/main...HEAD` · `42007d6` · 2 files, +6/−3 · graph risk **0.0**\n\n| | |\n|---|---|\n| **Findings** | 0 critical · 0 major · 0 minor |\n| **Risk** | 🟢 Low |\n| **Total** | 0 |\n\n✅ **No issues found.** The change looks clean against the policy.\n\n### 📝 Notes\n\nThe rule-engine leads (json-key spelling, latest/* versions, duplicate deps, undeclared script tools) were all checked against the diff and produce no real findings: zod is pinned to a specific range (^4.6.6, not latest/*), appears once, all json keys are spelled correctly, and no scripts reference undeclared tools. Zero findings is correct for this diff.\n\n**Verdict:** ✅ Approved.\n\n<sub>Context: code-review-graph · Rules: open-code-review · Policy: gstack review checklist</sub>\n",
+      "createdAt": "2026-12-21T00:42:58Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7897879597",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB1saDWQ",
+      "author": {
+        "login": "kilo-code-bot"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- kilo-review -->\n\n## Code Review Summary\n\n**Status:** No Issues Found | **Recommendation:** Merge\n\n<details>\n<summary><b>Files Reviewed (2 files)</b></summary>\n\n- `.agent/package.json`\n- `.agent/package-lock.json`\n\n</details>\n\n---\n<!-- kilo-usage -->\n<sub>Reviewed by nemotron-3.5-lightning:free · Input: 51.4K · Output: 4.6K · Cached: 270.3K</sub>",
+      "createdAt": "2026-12-21T01:07:31Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6#issuecomment-7898301273",
+      "viewerDidAuthor": false
+    }
+  ],
+  "createdAt": "2026-12-21T00:40:47Z",
+  "files": [
+    {
+      "path": ".agent/package-lock.json",
+      "additions": 3,
+      "deletions": 3,
+      "changeType": "MODIFIED"
+    },
+    {
+      "path": ".agent/package.json",
+      "additions": 3,
+      "deletions": 0,
+      "changeType": "MODIFIED"
+    }
+  ],
+  "headRefName": "fix/dependabot-alerts",
+  "labels": [
+    {
+      "id": "LA_kwDOOsV3ms8AAAADKECBEA",
+      "name": "size:XS",
+      "description": "This PR changes 0-9 lines, ignoring generated files",
+      "color": "1d76db"
+    }
+  ],
+  "mergedAt": null,
+  "number": 6,
+  "reviewDecision": "",
+  "reviews": [],
+  "state": "OPEN",
+  "title": "fix(deps): override zod to a patched release",
+  "updatedAt": "2026-12-21T01:08:05Z",
+  "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/6"
+}
