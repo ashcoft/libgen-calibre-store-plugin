@@ -1,0 +1,228 @@
+{
+  "author": {
+    "id": "MDQ6VXNlcjExMTU4NTQ=",
+    "is_bot": false,
+    "login": "ashcoft",
+    "name": "Dony Wibowo"
+  },
+  "baseRefName": "main",
+  "body": "## **User description**\nThis pull request was created by an AI agent (OpenHands) on behalf of @dony.\n\nDeletes `.github/workflows/pullfrog.yml`. The Pullfrog app has been uninstalled, so the workflow it installs has no consumer left; it only triggered on `workflow_dispatch` and passed nine provider API keys through to a third-party action.\n\nNo other file in the repository references it. Nothing to test at runtime.\n\n<!-- This is an auto-generated description by cubic. -->\n---\n## Summary by cubic\nRemoves the Pullfrog workflow since the Pullfrog app has been uninstalled, leaving it without a consumer. The workflow only ran on manual dispatch and forwarded ten provider API keys to the third-party `pullfrog/pullfrog` action.\n\nNo other repository files reference this workflow, so there is nothing to test at runtime.\n\n<sup>Written for commit d8571d0dea9c88f8ff2fe0e857da9de08b00239f. Summary will update on new commits.</sup>\n\n<a href=\"https://cubic.dev/pr/ashcoft/libgen-calibre-store-plugin/pull/7?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"><img alt=\"View guided diff\" src=\"https://www.cubic.dev/buttons/review-in-cubic-light.svg\"></picture></a> <a href=\"https://www.cubic.dev/action/auto-fix/pr/ashcoft/libgen-calibre-store-plugin/7?returnTo=https%3A%2F%2Fgithub.com%2Fashcoft%2Flibgen-calibre-store-plugin%2Fpull%2F7&source=description\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"><img alt=\"Turn on auto-fix\" src=\"https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg\"></picture></a>\n\n<!-- End of auto-generated description by cubic. -->\n\n## Summary by Sourcery\n\nCI:\n- Remove the Pullfrog GitHub Actions workflow.\n\n\n___\n\n## **CodeAnt-AI Description**\n**Remove unused Pullfrog workflow**\n\n### What Changed\n- Deleted the manually triggered Pullfrog workflow file\n- Removed forwarding of ten provider API keys to the third-party Pullfrog action\n\n### Impact\n`✅ Unused Pullfrog workflow removed`\n`✅ Provider API keys no longer passed to third-party action`\n<details><summary><strong>💡 Usage Guide</strong></summary>\n\n### Checking Your Pull Request\nEvery time you make a pull request, our system automatically looks through it. We check for security issues, mistakes in how you're setting up your infrastructure, and common code problems. We do this to make sure your changes are solid and won't cause any trouble later.\n\n### Talking to CodeAnt AI\nGot a question or need a hand with something in your pull request? You can easily get in touch with CodeAnt AI right here. Just type the following in a comment on your pull request, and replace \"Your question here\" with whatever you want to ask:\n<pre>\n<code>@codeant-ai ask: Your question here</code>\n</pre>\nThis lets you have a chat with CodeAnt AI about your pull request, making it easier to understand and improve your code.\n\n#### Example\n<pre>\n<code>@codeant-ai ask: Can you suggest a safer alternative to storing this secret?</code>\n</pre>\n\n### Preserve Org Learnings with CodeAnt\nYou can record team preferences so CodeAnt AI applies them in future reviews. Reply directly to the specific CodeAnt AI suggestion (in the same thread) and replace \"Your feedback here\" with your input:\n<pre>\n<code>@codeant-ai: Your feedback here</code>\n</pre>\nThis helps CodeAnt AI learn and adapt to your team's coding style and standards.\n\n#### Example\n<pre>\n<code>@codeant-ai: Do not flag unused imports.</code>\n</pre>\n\n### Retrigger review\nAsk CodeAnt AI to review the PR again, by typing:\n<pre>\n<code>@codeant-ai: review</code>\n</pre>\n\n### Check Your Repository Health\nTo analyze the health of your code repository, visit our dashboard at [https://app.codeant.ai](https://app.codeant.ai). This tool helps you identify potential issues and areas for improvement in your codebase, ensuring your repository maintains high standards of code health.\n\n</details>\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **Chores**\n  * Removed the manually triggered Pullfrog workflow and its optional configuration.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- Reviewable:start -->\n- - -\nThis change is [<img src=\"https://reviewable.io/review_button.svg\" height=\"34\" align=\"absmiddle\" alt=\"Reviewable\"/>](https://reviewable.io/reviews/ashcoft/libgen-calibre-store-plugin/7)\n<!-- Reviewable:end -->\n\n\n<!-- greptile_comment -->\n\n<!-- greptile_summary -->\n\n<h2>Confidence Score: 5/5<a href=\"https://app.greptile.com/api/retrigger?id=158526793&amp;reviewId=55952520&amp;sig=9ec49e26815c899b66acbf8f9a1fc9c7eb653c64ef36931d00a52571e7aa2cb6\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://greptile-static-assets.s3.amazonaws.com/badges/RetriggerDark.svg?v=2\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://greptile-static-assets.s3.amazonaws.com/badges/Retrigger.svg?v=2\"><img alt=\"Retrigger\" src=\"https://greptile-static-assets.s3.amazonaws.com/badges/Retrigger.svg?v=2\" align=\"right\"></picture></a><a href=\"https://app.greptile.com/-/switch-tenant?tenant=havo&amp;next=%2Fashcoft%2Flibgen-calibre-store-plugin%2Fpull%2F7&amp;utm_source=greptile_review&amp;utm_medium=github&amp;utm_campaign=view_in_greptile\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://greptile-static-assets.s3.amazonaws.com/badges/ViewInGreptileDark.svg?v=2\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://greptile-static-assets.s3.amazonaws.com/badges/ViewInGreptile.svg?v=2\"><img alt=\"View in Greptile\" src=\"https://greptile-static-assets.s3.amazonaws.com/badges/ViewInGreptile.svg?v=2\" align=\"right\"></picture></a></h2>\n\n<!-- greptile-impact-verdict --> This PR is safe to merge.\n\n<h3>Summary</h3>\n\nThis change removes the Pullfrog workflow, so GitHub Actions can no longer dispatch Pullfrog from this repository.\n\n- The Pullfrog workflow no longer offers a manual route to the agent.\n\n<!-- greptile_confidence_score:5 -->\n\n<sub>Reviews (1) · Last reviewed commit: [\"chore(ci): remove the Pullfrog workflow\"](https://github.com/ashcoft/libgen-calibre-store-plugin/commit/d8571d0dea9c88f8ff2fe0e857da9de08b00239f) · [Reviewed by Greptile v6](https://www.greptile.com/?utm_source=greptile_review&utm_medium=github&utm_campaign=review_public&utm_content=ashcoft/libgen-calibre-store-plugin)</sub>\n\n<!-- /greptile_comment -->",
+  "closedAt": "2026-12-26T18:59:14Z",
+  "comments": [
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4qyqcQ",
+      "author": {
+        "login": "bolt-new-by-stackblitz"
+      },
+      "authorAssociation": "NONE",
+      "body": "<a href=\"https://stackblitz.com/~/github.com/ashcoft/libgen-calibre-store-plugin/pull/7\"><img src=\"https://developer.stackblitz.com/img/review_pr_small.svg\" alt=\"Review PR in StackBlitz Codeflow\" align=\"left\" width=\"103\" height=\"20\" target=\"_blank\"></a> _Run & review this pull request in [StackBlitz Codeflow](https://stackblitz.com/~/github.com/ashcoft/libgen-calibre-store-plugin/pull/7)._\n",
+      "createdAt": "2026-12-26T16:35:33Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8097933937",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4qyutw",
+      "author": {
+        "login": "codeant-ai"
+      },
+      "authorAssociation": "NONE",
+      "body": "## <a href=\"https://codeant.ai/\" title=\"CodeAnt AI\"><img src=\"https://new-codeant-butcket.s3.us-west-1.amazonaws.com/badges/codeant-block-purple-v2.svg\" width=\"28\" height=\"28\" align=\"absmiddle\" style=\"vertical-align:middle\" alt=\"CodeAnt\" /></a>&nbsp; CodeAnt Review Status\n\n**✅&nbsp; Review completed**\n\n| Status | Commit | Started (UTC) | Finished (UTC) |\n| --- | --- | --- | --- |\n| ✅&nbsp; `#99bef` Reviewed your PR | `d8571d0` | Dec 26, 2026 · 16:35 | 16:36 |\n\n<!-- codeant-review-status:[{\"run_id\":\"99befec4b73a\",\"label\":\"Reviewed your PR\",\"commit\":\"d8571d0dea9c88f8ff2fe0e857da9de08b00239f\",\"started\":\"2026-12-26T16:35:35.974374\",\"finished\":\"2026-12-26T16:36:02.831679\",\"done\":true}] -->",
+      "createdAt": "2026-12-26T16:35:36Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8097935031",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4qyxeQ",
+      "author": {
+        "login": "sourcery-ai"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- Generated by sourcery-ai[bot]: start review_guide -->\n\n## Reviewer's Guide\n\n### Configuration\n\nDelete the unused Pullfrog workflow, which no longer has a consumer after the app was uninstalled.\n- `.github/workflows/pullfrog.yml` (deleted)\n\n---\n\n<details>\n<summary>Tips and commands</summary>\n\n#### Interacting with Sourcery\n\n- **Trigger a new review:** Comment `@sourcery-ai review` on the pull request.\n- **Continue discussions:** Reply directly to Sourcery's review comments.\n- **Generate a GitHub issue from a review comment:** Ask Sourcery to create an\n  issue from a review comment by replying to it. You can also reply to a\n  review comment with `@sourcery-ai issue` to create an issue from it.\n- **Generate a pull request title:** Write `@sourcery-ai` anywhere in the pull\n  request title to generate a title at any time. You can also comment\n  `@sourcery-ai title` on the pull request to (re-)generate the title at any time.\n- **Generate a pull request summary:** Write `@sourcery-ai summary` anywhere in\n  the pull request body to generate a PR summary at any time exactly where you\n  want it. You can also comment `@sourcery-ai summary` on the pull request to\n  (re-)generate the summary at any time.\n- **Generate reviewer's guide:** Comment `@sourcery-ai guide` on the pull\n  request to (re-)generate the reviewer's guide at any time.\n- **Resolve all Sourcery comments:** Comment `@sourcery-ai resolve` on the\n  pull request to resolve all Sourcery comments. Useful if you've already\n  addressed all the comments and don't want to see them anymore.\n- **Dismiss all Sourcery reviews:** Comment `@sourcery-ai dismiss` on the pull\n  request to dismiss all existing Sourcery reviews. Especially useful if you\n  want to start fresh with a new review - don't forget to comment\n  `@sourcery-ai review` to trigger a new review!\n\n#### Customizing Your Experience\n\nAccess your [dashboard](https://app.sourcery.ai/dashboard/review-settings?connection=github&owner=ashcoft&from_surface=github_bot&intent=review_settings&placement=comment) to:\n- Enable or disable review features such as the Sourcery-generated pull request\n  summary, the reviewer's guide, and others.\n- Change the review language.\n- Add, remove or edit custom review instructions.\n- Adjust other review settings.\n\n#### Getting Help\n\n- [Contact our support team](mailto:support@sourcery.ai) for questions or feedback.\n- Visit our [documentation](https://docs.sourcery.ai) for detailed guides and information.\n- Keep in touch with the Sourcery team by following us on [X/Twitter](https://x.com/SourceryAI), [LinkedIn](https://www.linkedin.com/company/sourcery-ai/) or [GitHub](https://github.com/sourcery-ai).\n\n</details>\n\n<!-- Generated by sourcery-ai[bot]: end review_guide -->",
+      "createdAt": "2026-12-26T16:35:38Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8097935737",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4qy6fA",
+      "author": {
+        "login": "coderabbitai"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- coderabbit-ai-generated:v1 -->\n\n<!-- This is an auto-generated comment: summarize by coderabbit.ai -->\n<!-- review_stack_entry_start -->\n\n<a href=\"https://app.coderabbit.ai/change-stack/ashcoft/libgen-calibre-store-plugin/pull/7?scope=ghh_OusAJGA4HG8ljoOV0wJvVx8NmnZIjc2DdjmxOu0xZWA&amp;cs_source=review_comment\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-stack-buttons-v1/explain-change-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-stack-buttons-v1/explain-change.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-stack-buttons-v1/explain-change.svg\" alt=\"Explain Change →\" height=\"32\"></picture></a>\n\n<!-- review_stack_entry_end -->\n<!-- recent_review_status_start -->\n\nNo actionable comments were generated in the recent review.\n\n<!-- recent_review_status_end -->\n<strong>Merge Risk:</strong> <strong><picture><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/risk-normal-16.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Moderate</strong> · up to <code>d8571</code>\n\n<!-- final_review_risk_start -->\n<!-- final_review_risk_label\n**Merge Risk:** **🟡 Moderate** · up to `d8571`\n-->\n<!-- final_review_risk_coverage:{\"sourceCommitId\":\"d8571d0dea9c88f8ff2fe0e857da9de08b00239f\",\"coveredCommitId\":\"d8571d0dea9c88f8ff2fe0e857da9de08b00239f\",\"kind\":\"reviewed\"} -->\n\nThis removes the manually launched Pullfrog workflow and its provider-secret access. No defect is established, but the executable CI configuration change warrants moderate exposure awareness because any remaining users lose that execution path.\n\n[View Merge Risk details in Change Stack](https://app.coderabbit.ai/change-stack/ashcoft/libgen-calibre-store-plugin/pull/7/commits/d8571d0dea9c88f8ff2fe0e857da9de08b00239f/runs/36434c44-577d-4afc-871f-522692160a2d/overview?scope=ghh_OusAJGA4HG8ljoOV0wJvVx8NmnZIjc2DdjmxOu0xZWA&cs_focus=merge-risk)\n<!-- final_review_risk_end -->\n<!-- walkthrough_start -->\n\n<details>\n<summary><strong>Walkthrough</strong></summary>\n<dl>\n<dd>\n<br>\n\nThe Pullfrog workflow was deleted. It included manual-dispatch inputs, permissions, checkout and agent steps, provider API-key settings, and optional Bedrock and Vertex AI examples.\n\n**Changes: Pullfrog workflow removal**\n\n|Layer / File(s)|Summary|\n|:---|:---|\n|**Remove the Pullfrog workflow** <br> `.github/workflows/pullfrog.yml`|The manually dispatched workflow and its configuration were deleted.|\n\n<!-- change_assessment_start -->\n\n\n**Estimated code review effort:** 1 (Trivial) | ~3 minutes\n\n<!-- change_assessment_commit:\"d8571d0dea9c88f8ff2fe0e857da9de08b00239f\" -->\n<!-- change_assessment_priority:{\"version\":1,\"urgency\":\"p3\",\"manual\":false} -->\n**Change:** Other\n<!-- change_assessment_end -->\n\n</dd>\n</dl>\n</details>\n\n<!-- walkthrough_end -->\n<!-- pre_merge_checks_walkthrough_start -->\n\n<details>\n<summary><strong>Pre-merge checks: <sup><picture><img src=\"https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-counter-passed-14-v2.svg\" width=\"14\" height=\"14\" align=\"middle\" alt=\"Passed\" title=\"Passed\"></picture></sup> 4</strong></summary>\n<dl>\n<dd>\n<br>\n\n| Check | Explanation |\n| :- | :- |\n| ![Passed](https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-passed.svg)&nbsp;Title check | The title names the main change: removal of the Pullfrog CI workflow. The raw summary confirms that .github/workflows/pullfrog.yml was deleted, and the objectives give the reason (the Pullfrog app was… |\n| ![Passed](https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-passed.svg)&nbsp;Linked Issues check | Details from the previous assessment are unavailable. |\n| ![Passed](https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-passed.svg)&nbsp;Out of Scope Changes check | Details from the previous assessment are unavailable. |\n| ![Passed](https://storage.googleapis.com/coderabbit_public_assets/pre-merge-checks-passed.svg)&nbsp;Description Check | Check skipped - CodeRabbit’s high-level summary is enabled. |\n\n<details>\n<summary><strong>Full details: Title check</strong></summary>\n<dl>\n<dd>\n<br>\n\n**Explanation**\n\nThe title names the main change: removal of the Pullfrog CI workflow. The raw summary confirms that .github/workflows/pullfrog.yml was deleted, and the objectives give the reason (the Pullfrog app was uninstalled, so the workflow had no consumer). The title uses the conventional commit prefix chore(ci) and is short, specific, and free of noise.\n\n</dd>\n</dl>\n</details>\n\n</dd>\n</dl>\n</details>\n\n<!-- pre_merge_checks_walkthrough_end -->\n\n<!-- autopilot:start -->\n- [ ] <!-- {\"checkboxId\":\"2708ad07-9f24-4260-9c11-7dc76a49f2e3\"} --> <strong title=\"Keep fixing CodeRabbit findings and required CI, and resolving merge conflicts\">Autofix</strong> · Keep fixing CodeRabbit findings and required CI, and resolving merge conflicts\n<!-- autopilot:end -->\n<!-- tips_start -->\n\n\n\nThanks for using [CodeRabbit](https://coderabbit.ai?utm_source=oss&utm_medium=github&utm_campaign=ashcoft/libgen-calibre-store-plugin&utm_content=7)! It's free for OSS, and your support helps us grow. If you like it, consider giving us a shout-out.\n\n<details>\n<summary><strong>Share</strong></summary>\n<dl>\n<dd>\n<br>\n\n- [X](https://twitter.com/intent/tweet?text=I%20just%20used%20%40coderabbitai%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20the%20proprietary%20code.%20Check%20it%20out%3A&url=https%3A//coderabbit.ai)\n- [Mastodon](https://mastodon.social/share?text=I%20just%20used%20%40coderabbitai%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20the%20proprietary%20code.%20Check%20it%20out%3A%20https%3A%2F%2Fcoderabbit.ai)\n- [Reddit](https://www.reddit.com/submit?title=Great%20tool%20for%20code%20review%20-%20CodeRabbit&text=I%20just%20used%20CodeRabbit%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20proprietary%20code.%20Check%20it%20out%3A%20https%3A//coderabbit.ai)\n- [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcoderabbit.ai&mini=true&title=Great%20tool%20for%20code%20review%20-%20CodeRabbit&summary=I%20just%20used%20CodeRabbit%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20proprietary%20code)\n\n</dd>\n</dl>\n</details>\n\n<!-- tips_end -->\n\n\n\n<!-- recent_review_start -->\n\n<h6>\n<details>\n<summary><strong><picture><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/info.svg\" width=\"12\" height=\"12\" align=\"absmiddle\" alt=\"\"></picture> Recent review info</strong></summary>\n<dl>\n<dd>\n<br>\n\n<!-- review_info_content -->\n<details>\n<summary><strong><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/cog-dark.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/cog.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Run configuration</strong></summary>\n<dl>\n<dd>\n<br>\n\n- **Source mode**: Auto\n- **Repository**: Unavailable\n- **Branch**: Unavailable\n- **File**: No configuration file from this repository applied\n- **Commit**: Unavailable\n- **Layers**: Repository UI\n- **Review profile**: CHILL\n- **Plan**: Advanced\n- **Run ID**: `36434c44-577d-4afc-871f-522692160a2d`\n\n</dd>\n</dl>\n</details>\n\n<details>\n<summary><strong><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/git-commit-horizontal-dark.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/git-commit-horizontal.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Commits</strong></summary>\n<dl>\n<dd>\n<br>\n\nReviewing files that changed from the base of the PR and between cba7e9779cffa1266c2d1603fecfa8f080f6c96b and d8571d0dea9c88f8ff2fe0e857da9de08b00239f.\n\n</dd>\n</dl>\n</details>\n\n<details>\n<summary><strong><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/file-plus-corner-dark.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/file-plus-corner.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Files selected for processing: 1</strong></summary>\n<dl>\n<dd>\n<br>\n\n* `.github/workflows/pullfrog.yml`\n\n</dd>\n</dl>\n</details>\n\n<details>\n<summary><strong><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/file-no-changes-dark.svg\"><img src=\"https://storage.googleapis.com/coderabbit_public_assets/review-comment-icons-v1/file-no-changes.svg\" width=\"16\" height=\"16\" align=\"absmiddle\" alt=\"\"></picture> Files with no reviewable changes: 1</strong></summary>\n<dl>\n<dd>\n<br>\n\n* .github/workflows/pullfrog.yml\n\n</dd>\n</dl>\n</details>\n\n**Included review availability:** This review used your included allowance. Your plan provides up to 1 included review per hour; 0 remain after this review.\n\n</dd>\n</dl>\n</details>\n</h6>\n\n<!-- recent_review_end -->",
+      "createdAt": "2026-12-26T16:35:45Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8097938044",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4qzNAA",
+      "author": {
+        "login": "greptile-apps"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- greptile_security_summary:0 -->\n\n<!-- greptile_security_run:872401 -->\n\n# <a href=\"\"><img alt=\"security\" src=\"https://greptile-static-assets.s3.amazonaws.com/badges/Security.svg?v=2\" height=\"16\"></a> Security Review\n\nThis PR appears safe to merge from a security standpoint.\n\n<details><summary><strong>What was checked</strong></summary>\n\n* This PR only deletes the pullfrog workflow, which removes a third-party action that had access to about ten provider API keys and was dispatch-only, so this change improves security.\n* No remaining workflow, script, or config in the repo references pullfrog, so nothing breaks or loses a guard when it is removed.\n* No runtime code, plugin code, permissions, secrets, or authorization checks change in this PR.\n</details>\n\n<sub>Reviews (1) · Last reviewed commit: [\"chore(ci): remove the Pullfrog workflow\"](https://github.com/ashcoft/libgen-calibre-store-plugin/commit/d8571d0dea9c88f8ff2fe0e857da9de08b00239f) · [Reviewed by Greptile](https://www.greptile.com/?utm_source=greptile_review&utm_medium=github&utm_campaign=review_public&utm_content=ashcoft/libgen-calibre-store-plugin)</sub>\n\n<!-- greptile-security:872401:summary:0 -->",
+      "createdAt": "2026-12-26T16:35:58Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8097942784",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4qzdUA",
+      "author": {
+        "login": "mergify"
+      },
+      "authorAssociation": "NONE",
+      "body": "This pull request is merged. <!-- mergify:queue-control-withdrawn:queue -->",
+      "createdAt": "2026-12-26T16:36:11Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8097946960",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4qze1A",
+      "author": {
+        "login": "codeant-ai"
+      },
+      "authorAssociation": "NONE",
+      "body": "## <a href=\"https://codeant.ai/\" title=\"CodeAnt AI\"><img src=\"https://new-codeant-butcket.s3.us-west-1.amazonaws.com/badges/codeant-block-purple-v2.svg\" width=\"28\" height=\"28\" align=\"absmiddle\" style=\"vertical-align:middle\" alt=\"CodeAnt\" /></a>&nbsp; CodeAnt PR Risk\n\n**🟢&nbsp; Low Risk**\n\n- The PR appears safe to merge; no actionable issues were identified in the review.\n\n**Assessed commit:** `d8571d0dea9c`",
+      "createdAt": "2026-12-26T16:36:12Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8097947348",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4q0EBw",
+      "author": {
+        "login": "codacy-production"
+      },
+      "authorAssociation": "NONE",
+      "body": "## Up to standards :white_check_mark:\n<details><summary><strong>🟢 Issues</strong>  <code>0 issues</code></summary>\n\n> <br/>\n>\n> \n>\n> **Results:**\n> `0` new issues\n>\n>\n>\n> [View in Codacy](https://app.codacy.com/gh/ashcoft/libgen-calibre-store-plugin/pull-requests/7/issues)\n> <br/>\n</details>\n\n\n\n\n\n\n\n<sub>`NEW` Get contextual insights on your PRs based on Codacy's metrics, along with PR and Jira context, without leaving GitHub. [Enable AI reviewer](https://app.codacy.com/organizations/gh/ashcoft/integrations/provider)</sub>\n<sub>`TIP` This summary will be updated as you push new changes.</sub>\n\n<!-- a1b2c3d4-e5f6-7890-abcd-ef1234567890 -->",
+      "createdAt": "2026-12-26T16:36:41Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8097956871",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4q56Dw",
+      "author": {
+        "login": "mergestorm-vortex"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- code-review-agent:overview -->\n### Repository overview\n\n<details>\n<summary>Architecture and data flow</summary>\n\n### Architecture\n- This is a single-purpose Python Calibre Store plugin, not an application server. `__init__.py` registers a `StoreBase` plugin named Library Genesis, declares version 1.6.0, EPUB/PDF formats, and points Calibre to `calibre_plugins.store_libgen.libgen_plugin:LibgenStorePlugin` as its implementation.\n- `libgen_plugin.py` contains the plugin UI/configuration and the full search-to-download integration. It uses Calibre’s browser, store result and dialog interfaces, PyQt widgets, and BeautifulSoup/html5lib for the legacy HTML frontend.\n- Repository-level Nx configuration provides a `build` target that runs Python `compileall` on the two plugin modules. There is no root `package.json` in the snapshot; Nx metadata is in `nx.json` and `project.json`.\n\n### Key modules and request flow\n- Mirror constants distinguish legacy HTML table domains from JSON/API (SPA) domains. In automatic mode, `check_url` probes API mirrors first and then checks legacy homepages; a selected configured mirror is used directly. The configuration widget persists the choice, and the plugin’s `open` method opens a selected detail page or the mirror homepage in Calibre’s embedded or external browser.\n- `search()` delegates to `search_libgen()`, which dispatches by mirror type. For legacy mirrors it builds a Libgen table-search URL, fetches HTML, extracts column indexes from table headers, and maps rows to Calibre `SearchResult` objects with title, author, year/size/pages, format, cover, detail URL, and unlocked DRM status. The request uses Libgen’s legacy Google-mode query behavior.\n- For API mirrors, `search_spa()` sends the query and collection to `/api/search/by-params`, advancing an offset until the requested result count or API total is reached. It filters duplicate IDs, maps returned book fields to `SearchResult`, and keeps the `/book/<id>` detail page as the result’s browser destination. API results include year and language in the display metadata.\n- Calibre obtains download details through `get_details()`. Legacy results fetch and parse the detail page for a `get.php` URL. API results use `resolve_spa_download()` to retrieve provider landing links, resolve a token through the provider’s decrypt API, validate the returned book identity and explicit download endpoint, and optionally attach a cover. If API resolution fails, the detail page remains available to open.\n\n### Tests and conventions\n- `tests/test_libgen_plugin.py` uses `unittest`, fake browser/response objects, and patched requests to exercise both frontends and configuration. The covered scenarios include legacy result extraction and download links, API pagination and duplicate handling, API download resolution, mirror persistence, and bounded legacy retries.\n- Plugin-facing results are represented with Calibre’s `SearchResult`; network access flows through Calibre’s browser helper except the simple legacy homepage health check, which uses `urllib.request.urlopen`. API and legacy search paths share mirror selection but use separate parsing/resolution paths.\n- Release documentation says release tags should match the version in `__init__.py` and the release attachment should be named `libgen-plugin-<version>.zip`. Installation and runtime use are through Calibre’s plugin loader and Get Books store selection.\n\n### Data flow\n\n```mermaid\nflowchart TD\n    A[\"Calibre Get Books search\"] --> B[\"LibgenStorePlugin.search\"]\n    C[\"Mirror setting or auto-detect\"] --> D[\"Selected mirror\"]\n    B --> D\n    D --> E{\"Frontend type\"}\n    E -->|\"legacy HTML\"| F[\"Fetch and parse HTML table\"]\n    E -->|\"JSON API\"| G[\"Paginated JSON search\"]\n    F --> H[\"Calibre SearchResult objects\"]\n    G --> H\n    H --> I[\"Calibre requests result details\"]\n    I --> J{\"Detail frontend\"}\n    J -->|\"legacy HTML\"| K[\"Parse detail page for get.php URL\"]\n    J -->|\"JSON API\"| L[\"Resolve provider token and download endpoint\"]\n    K --> M[\"Download URL or open book detail\"]\n    L --> M\n```\n\n</details>\n\n<!-- code-review-agent:review-status -->\n<p>1 review · last at <a href=\"https://github.com/ashcoft/libgen-calibre-store-plugin/commit/d8571d0dea9c88f8ff2fe0e857da9de08b00239f\"><code>d8571d0</code></a> chore(ci): remove the Pullfrog workflow · Generated from <code>main</code></p>",
+      "createdAt": "2026-12-26T16:41:29Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8098052623",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4rMycg",
+      "author": {
+        "login": "kilo-code-bot"
+      },
+      "authorAssociation": "NONE",
+      "body": "<!-- kilo-review -->\n\n## Code Review Summary\n\n**Status:** No Issues Found | **Recommendation:** Merge\n\n<details>\n<summary><b>Files Reviewed (1 file)</b></summary>\n\n- `.github/workflows/pullfrog.yml`\n\n</details>\n\n---\n<!-- kilo-usage -->\n<sub>Reviewed by nemotron-3.5-lightning:free · Input: 68.3K · Output: 9.3K · Cached: 732.9K</sub>",
+      "createdAt": "2026-12-26T16:56:51Z",
+      "includesCreatedEdit": true,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8098361970",
+      "viewerDidAuthor": false
+    },
+    {
+      "id": "IC_kwDOOsV3ms8AAAAB4tPQKw",
+      "author": {
+        "login": "ashcoft"
+      },
+      "authorAssociation": "OWNER",
+      "body": "<!-- havo-code-review -->\n## 🔍 Automated PR Review\n\nThis PR deletes `.github/workflows/pullfrog.yml`, a manually dispatched GitHub Actions workflow that ran the Pullfrog agent with many provider API keys injected as environment variables. The change is a pure deletion (0 insertions, 58 deletions) touching only CI configuration, with no source code, tests, or documentation modified. Removing the workflow removes a surface that previously broadcast a large set of secrets into job environment variables, so the change reduces rather than increases risk. No defect is introduced by the deletion itself.\n\n`origin/main...HEAD` · `d8571d0` · 1 files, +0/−58 · graph risk **0.0**\n\n| | |\n|---|---|\n| **Findings** | 0 critical · 0 major · 0 minor |\n| **Risk** | 🟢 Low |\n| **Total** | 0 |\n\n✅ **No issues found.** The change looks clean against the policy.\n\n### 📝 Notes\n\nThe rule-engine run was skipped (no items selected) and the code graph reports risk score 0.0 with no changed functions, affected flows, or test gaps. Since the only change is deletion of a workflow file, there is no code path to review for bugs, security issues, or performance regressions. The deletion is sound; zero findings.\n\n**Verdict:** ✅ Approved.\n\n<sub>Context: code-review-graph · Rules: open-code-review · Policy: gstack review checklist</sub>\n",
+      "createdAt": "2026-12-26T18:42:50Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7#issuecomment-8100499499",
+      "viewerDidAuthor": false
+    }
+  ],
+  "createdAt": "2026-12-26T16:35:30Z",
+  "files": [
+    {
+      "path": ".github/workflows/pullfrog.yml",
+      "additions": 0,
+      "deletions": 58,
+      "changeType": "DELETED"
+    }
+  ],
+  "headRefName": "chore/remove-pullfrog-workflow-1798302927",
+  "labels": [],
+  "mergedAt": "2026-12-26T18:59:14Z",
+  "number": 7,
+  "reviewDecision": "",
+  "reviews": [
+    {
+      "id": "PRR_kwDOOsV3ms8AAAABhF6m6w",
+      "author": {
+        "login": "sourcery-ai"
+      },
+      "authorAssociation": "NONE",
+      "body": "Hey - I've reviewed your changes and they look great!\n\n***\n\n<details>\n<summary>Sourcery is free for open source - if you like our reviews please consider sharing them ✨</summary>\n\n- [X](https://twitter.com/intent/tweet?text=I%20just%20got%20an%20instant%20code%20review%20from%20%40SourceryAI%2C%20and%20it%20was%20brilliant%21%20It%27s%20free%20for%20open%20source%20and%20has%20a%20free%20trial%20for%20private%20code.%20Check%20it%20out%20https%3A//sourcery.ai/%3Futm_source%3Dtwitter%26utm_medium%3Dsocial%26utm_campaign%3Dbot_review_share)\n- [Mastodon](https://mastodon.social/share?text=I%20just%20got%20an%20instant%20code%20review%20from%20%40SourceryAI%2C%20and%20it%20was%20brilliant%21%20It%27s%20free%20for%20open%20source%20and%20has%20a%20free%20trial%20for%20private%20code.%20Check%20it%20out%20https%3A//sourcery.ai/%3Futm_source%3Dmastodon%26utm_medium%3Dsocial%26utm_campaign%3Dbot_review_share)\n- [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A//sourcery.ai/%3Futm_source%3Dlinkedin%26utm_medium%3Dsocial%26utm_campaign%3Dbot_review_share)\n- [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//sourcery.ai/%3Futm_source%3Dfacebook%26utm_medium%3Dsocial%26utm_campaign%3Dbot_review_share)\n\n</details>\n\n<!--\n<agent_instructions>\nSourcery reviewed this pull request. Handle the review as follows:\n1. Triage every unresolved Sourcery review comment on this pull request: fix the issue, or reply to the comment with the reason you are not fixing it.\n2. Sourcery re-reviews the first 5 pushes to this pull request automatically; 5 automatic re-reviews remain. After each push, wait for the `Sourcery review` check again and read its summary. When a review raises nothing new to fix, you are done.\n</agent_instructions>\n-->",
+      "submittedAt": "2026-12-26T16:36:33Z",
+      "includesCreatedEdit": false,
+      "reactionGroups": [],
+      "state": "COMMENTED",
+      "commit": {
+        "oid": "d8571d0dea9c88f8ff2fe0e857da9de08b00239f"
+      }
+    },
+    {
+      "id": "PRR_kwDOOsV3ms8AAAABhF7rpQ",
+      "author": {
+        "login": "llamapreview"
+      },
+      "authorAssociation": "NONE",
+      "body": "### LlamaPReview — Verification needed\n\nWhether repository references or external consumers of the workflow remain. A confirmed consumer would change the assessment of removal; evidence of none would support objective closure.\n\nExact-head CI remains unresolved (3 pending); no CI-dependent merge-safety claim is made.\n\nOwner action: Check PR-head content for references and confirm whether the app or any external dispatcher still uses the workflow.\n\n<details>\n<summary>Review details and evidence</summary>\n\n### Material unknowns\n- Whether repository references or external consumers of the workflow remain. A confirmed consumer would change the assessment of removal; evidence of none would support objective closure.\n\n</details>\n\n---\n*Still coding alone? [Open CarbonChat, a chat room right inside Codex.](https://carbonchat.codexforwork.com/)*",
+      "submittedAt": "2026-12-26T16:40:07Z",
+      "includesCreatedEdit": false,
+      "reactionGroups": [],
+      "state": "COMMENTED",
+      "commit": {
+        "oid": "d8571d0dea9c88f8ff2fe0e857da9de08b00239f"
+      }
+    }
+  ],
+  "state": "MERGED",
+  "title": "chore(ci): remove the Pullfrog workflow",
+  "updatedAt": "2026-12-26T18:59:21Z",
+  "url": "https://github.com/ashcoft/libgen-calibre-store-plugin/pull/7"
+}
